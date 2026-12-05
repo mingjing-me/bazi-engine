@@ -1,6 +1,6 @@
 {
   "name": "@mingjing-me/bazi-engine",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "八字排盘事实层引擎：阳历/农历输入、真太阳时（经度+均时差）、晚子时双口径、排盘反查、大运起运细算、象法层（纳音/旬空/星运自坐/四件套/神煞）、六爻装卦。BaZi (Four Pillars) charting engine — solar & lunar input, true solar time, reverse lookup, luck pillars, symbolic layer, LiuYao casting.",
   "type": "module",
   "main": "dist/index.js",
@@ -31,6 +31,11 @@
   "homepage": "https://docs.mingjing.me/",
   "bugs": "https://github.com/mingjing-me/bazi-engine/issues",
   "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-agent",
+    "llm-tools",
     "bazi",
     "four-pillars",
     "chinese-astrology",
@@ -48,9 +53,16 @@
     "node": ">=18"
   },
   "dependencies": {
-    "lunar-javascript": "^1.7.8"
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "lunar-javascript": "^1.7.8",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@types/node": "^26.6.11",
     "typescript": "^5.6.0"
-  }
+  },
+  "bin": {
+    "bazi-engine": "dist/mcp.js"
+  },
+  "mcpName": "io.github.mingjing-me/bazi-engine"
 }

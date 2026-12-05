@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 0.2.0 — 2026-12-05
+
+- 新增 MCP server（stdio）：5 个工具 build_chart / build_chart_lunar / reverse_lookup / cast_liuyao / list_places，全部只读纯计算注解
+- 登记进 MCP 官方 Registry：io.github.mingjing-me/bazi-engine
+- 测试扩至 20 例（含 6 例 MCP stdio 按名调用）
+
 ## 0.1.0 — 2026-12-04
 
 首个公开版本。明镜解ME 线上站同源事实层底座抽包：

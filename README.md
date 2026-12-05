@@ -14,6 +14,17 @@
 npm install @mingjing-me/bazi-engine
 ```
 
+## 给 AI 用（MCP）
+
+本库自带 MCP server，AI 客户端（Claude / Kimi / Cursor 等）可直接调用排盘：
+
+```json
+{ "mcpServers": { "bazi-engine": { "command": "npx", "args": ["@mingjing-me/bazi-engine"] } } }
+```
+
+5 个工具（全部只读纯计算）：`build_chart`（阳历排盘）、`build_chart_lunar`（农历排盘）、`reverse_lookup`（排盘反查）、`cast_liuyao`（六爻装卦）、`list_places`（城市经度表）。
+已登记进 MCP 官方 Registry：`io.github.mingjing-me/bazi-engine`。
+
 ## 快速上手
 
 ```ts
