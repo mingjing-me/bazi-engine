@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.mingjing-me/bazi-engine",
   "title": "八字排盘底座 · bazi-engine",
-  "description": "八字排盘事实层引擎：四柱干支、十神、藏干、纳音、旬空、星运/自坐、神煞、胎元胎息命宫身宫、大运起运细算（交节时刻修正）、真太阳时、农历闰月、晚子时双口径、排盘反查、六爻装卦。只排盘不占断。BaZi (Four Pillars) charting engine — solar/lunar input, true solar time, reverse lookup, luck pillars, LiuYao casting. Facts layer only, no verdicts.",
+  "description": "八字排盘事实层：四柱/真太阳时/农历闰月/晚子时双口径/排盘反查/六爻装卦。只排盘不占断。BaZi charting engine — facts layer only.",
   "version": "0.2.0",
   "repository": {
     "url": "https://github.com/mingjing-me/bazi-engine",
